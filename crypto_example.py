@@ -25,3 +25,4 @@ signed_tx = w3.eth.account.sign_transaction(tx, PRIVATE_KEY)
 tx_hash = w3.eth.send_raw_transaction(signed_tx.raw_transaction)
 
 print(f"Transaction sent: {tx_hash.hex()}")
+# this comment is a test comment to do my second commit for this toturial! :D
